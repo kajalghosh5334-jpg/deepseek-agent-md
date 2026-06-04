@@ -59,7 +59,7 @@
 ## 部署与发布
 | skill_id | 能力描述 | 触发关键词 |
 |----------|----------|------------|
-| ship | 发布流程，版本号，CHANGELOG | 发版,release,CHANGELOG |
+| ship | 发布流程，版本号，CHANGELOG | 发版,release,CHANGELOG,推送GitHub,同步GitHub,上传,推代码,提交PR,PR |
 | land-and-deploy | 合入与部署 | 合入,部署,主干 |
 | canary | 部署后金丝雀监控 | 金丝雀,灰度,监控 |
 | setup-deploy | 部署配置 | 部署配置,环境初始化 |
